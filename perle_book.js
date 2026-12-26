@@ -72,5 +72,4 @@ words: ['robe', 'perle', 'royaume'],
 fr: 'Elle s’est élancée vers moi et m’a enveloppé tout entier de sa beauté et de sa sagesse. Revêtu de ma robe de lumière et tenant la perle unique, je suis monté vers la porte du palais de mon Père. J’ai incliné la tête devant la gloire de Celui qui me l’avait envoyée ; Il m’a accueilli dans la joie dans le royaume de mon Père, et tous ses serviteurs m’ont célébré par des chants d’allégresse.',
 ru: 'Оно устремилось ко мне и окутало меня всего своей красотой и мудростью. Облечённый в моё Одеяние Света и держа в руках единственную Жемчужину, я взошёл к вратам чертога Отца моего. Я склонил голову перед славой Того, Кто послал его мне; Он с радостью принял меня в царстве Отца моего, и все служители Его воспели мне хвалебные песни.',
 meaning: 'Смысл стихов 97–105: Круг замкнулся — душа вернулась домой не с пустыми руками, а с Жемчужиной прожитого опыта и в полном сиянии своего пробуждённого Имени.' }
-]
 ];
